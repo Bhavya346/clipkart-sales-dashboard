@@ -27,18 +27,24 @@ Track revenue, orders and product/city performance to understand what drives sal
 - Excel / CSV for the dataset
 
 ## 📁 Project Structure
-See folder layout above: `data/`, `dashboard/`, `images/`, `docs/`.
+```
+clipkart-sales-dashboard/
+├── images/
+│   └── dashboard_preview.png
+├── Mini_Project_ClipKart.pbix
+├── clipkart_ecommerce_data.csv
+└── README.md
+```
 
 ## 🚀 How to Use
 1. Clone the repo: `git clone https://github.com/Bhavya346/clipkart-sales-dashboard.git`
-2. Open `dashboard/ClipKart_Performance_Report.pbix` in Power BI Desktop.
-3. If prompted, refresh the data source to point to `data/clipkart_sales.csv`.
+2. Open `Mini_Project_ClipKart.pbix` in Power BI Desktop.
+3. If prompted, refresh the data source and point it to `clipkart_ecommerce_data.csv`.
 
 ## 💡 Insights
 - Revenue is evenly spread across the three categories.
 - Chennai is the top-performing city.
-- Add your own findings here.
 
 ## 👤 Author
-Name – Bhavya Singh 
-[LinkedIn]- www.linkedin.com/in/bhavyasingh002
+**Bhavya Singh**
+[LinkedIn](https://www.linkedin.com/in/bhavyasingh002) | [GitHub](https://github.com/Bhavya346)
